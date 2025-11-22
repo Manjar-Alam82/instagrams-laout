@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Full App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <h2>Instagram</h2>
+        <div class="top-icons">
+            <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+            <img src="https://cdn-icons-png.flaticon.com/512/1077/1077035.png">
+        </div>
+    </div>
+
+    <!-- ================= HOME PAGE ================= -->
+    <div class="page" id="homePage">
+
+        <!-- STORIES -->
+        <div class="stories">
+            <div class="story"><img src="https://i.pravatar.cc/150?img=1"><p>You</p></div>
+            <div class="story"><img src="https://i.pravatar.cc/150?img=2"><p>Riya</p></div>
+            <div class="story"><img src="https://i.pravatar.cc/150?img=3"><p>Aman</p></div>
+            <div class="story"><img src="https://i.pravatar.cc/150?img=4"><p>Alina</p></div>
+        </div>
+
+        <!-- POSTS -->
+        <div class="post">
+            <div class="post-header">
+                <img src="https://i.pravatar.cc/150?img=9">
+                <h3>_manjar_</h3>
+            </div>
+            <img class="post-img" src="https://images.pexels.com/photos/406831/pexels-photo-406831.jpeg">
+            <div class="post-icons">
+                <img src="https://cdn-icons-png.flaticon.com/512/1077/1077035.png">
+                <img src="https://cdn-icons-png.flaticon.com/512/1380/1380338.png">
+                <img src="https://cdn-icons-png.flaticon.com/512/1380/1380335.png">
+            </div>
+            <p class="likes">12,453 likes</p>
+            <p class="caption"><b>_manjar_</b> Enjoying life!</p>
+        </div>
+
+    </div>
+
+    <!-- ================= SEARCH PAGE ================= -->
+    <div class="page" id="searchPage" style="display:none;">
+        <input type="text" class="search-box" placeholder="Search">
+        <div class="search-grid">
+            <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg">
+            <img src="https://images.pexels.com/photos/91227/pexels-photo-91227.jpeg">
+            <img src="https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg">
+            <img src="https://images.pexels.com/photos/459225/pexels-photo-459225.jpeg">
+        </div>
+    </div>
+
+    <!-- ================= REELS PAGE ================= -->
+    <div class="page" id="reelsPage" style="display:none;">
+        <div class="reel-video">
+            <h2>🔥 Reels</h2>
+            <img src="https://images.pexels.com/photos/1209843/pexels-photo-1209843.jpeg">
+        </div>
+    </div>
+
+    <!-- ================= PROFILE PAGE ================= -->
+    <div class="page" id="profilePage" style="display:none;">
+        <div class="profile-header">
+            <img src="https://i.pravatar.cc/150?img=11">
+            <div>
+                <h2>_manjar_</h2>
+                <p>Full Stack Developer</p>
+            </div>
+        </div>
+
+        <div class="profile-stats">
+            <div><h3>210</h3><p>Posts</p></div>
+            <div><h3>10.5K</h3><p>Followers</p></div>
+            <div><h3>500</h3><p>Following</p></div>
+        </div>
+
+        <div class="profile-grid">
+            <img src="https://images.pexels.com/photos/34950/pexels-photo.jpg">
+            <img src="https://images.pexels.com/photos/2253275/pexels-photo-2253275.jpeg">
+            <img src="https://images.pexels.com/photos/771742/pexels-photo-771742.jpeg">
+        </div>
+    </div>
+
+    <!-- ================= DM PAGE ================= -->
+    <div class="page" id="dmPage" style="display:none;">
+        <h2 class="dm-title">Messages</h2>
+
+        <div class="dm-row">
+            <img src="https://i.pravatar.cc/150?img=8">
+            <div>
+                <h3>Riya</h3>
+                <p>Typing...</p>
+            </div>
+        </div>
+
+        <div class="dm-row">
+            <img src="https://i.pravatar.cc/150?img=7">
+            <div>
+                <h3>Aman</h3>
+                <p>Seen 2m ago</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM NAV -->
+    <div class="bottom-nav">
+        <img onclick="showPage('homePage')" src="https://cdn-icons-png.flaticon.com/512/1828/1828791.png">
+        <img onclick="showPage('searchPage')" src="https://cdn-icons-png.flaticon.com/512/54/54481.png">
+        <img onclick="showPage('reelsPage')" src="https://cdn-icons-png.flaticon.com/512/25/25694.png">
+        <img onclick="showPage('profilePage')" src="https://cdn-icons-png.flaticon.com/512/1077/1077063.png">
+        <img onclick="showPage('dmPage')" src="https://cdn-icons-png.flaticon.com/512/1077/1077035.png">
+    </div>
+
+</div>
+
+<script>
+function showPage(id){
+    document.querySelectorAll('.page').forEach(p => p.style.display = "none");
+    document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
